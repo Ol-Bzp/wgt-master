@@ -66,6 +66,4 @@ You need Go 1.24 or newer and `zip`. To test without a TV, use the simulator in 
 
 Author: **Ol.Bzp**. License: [MIT](LICENSE).
 
-Some compatibility rules, the Samsung certificate procedure and its issuer files come from [Apps2Samsung](https://github.com/Apps2Samsung/Apps2Samsung) 3.2.1 (MIT); see [THIRD-PARTY.txt](THIRD-PARTY.txt).
-
 This program is unofficial and not affiliated with Samsung. Samsung and Tizen are trademarks of their respective owners.

@@ -64,6 +64,4 @@ sh build.sh
 
 Автор: **Ol.Bzp**. Ліцензія [MIT](LICENSE).
 
-Частину правил сумісності, порядок отримання сертифіката Samsung і файли його видавців узято з [Apps2Samsung](https://github.com/Apps2Samsung/Apps2Samsung) 3.2.1 (MIT), подробиці в [THIRD-PARTY.txt](THIRD-PARTY.txt).
-
 Програма неофіційна і не пов'язана з компанією Samsung. Samsung і Tizen є торговими марками їхніх власників.
