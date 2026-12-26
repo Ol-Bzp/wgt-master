@@ -4,7 +4,9 @@
 
 A Windows program that installs `.wgt` apps on Samsung (Tizen) TVs. It finds the TV on your home network, shows what to turn on, and installs the file. You can control it from the computer or from a phone.
 
-### [Download the latest version](https://github.com/Ol-Bzp/wgt-master/releases/latest)
+## [⬇ Download WGT-Master.zip](https://github.com/Ol-Bzp/wgt-master/releases/latest/download/WGT-Master.zip)
+
+Windows 10 or 11, 3.5 MB. [All versions and changes](https://github.com/Ol-Bzp/wgt-master/releases)
 
 ![List of TVs](docs/1-tv-en.png)
 

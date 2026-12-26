@@ -4,7 +4,9 @@
 
 Програма для Windows, яка встановлює програми у форматі `.wgt` на телевізори Samsung (Tizen). Вона сама знаходить телевізор у домашній мережі, підказує, що на ньому увімкнути, і встановлює файл. Керувати можна з комп'ютера або з телефона.
 
-### [Завантажити останню версію](https://github.com/Ol-Bzp/wgt-master/releases/latest)
+## [⬇ Завантажити WGT-Master.zip](https://github.com/Ol-Bzp/wgt-master/releases/latest/download/WGT-Master.zip)
+
+Windows 10 або 11, 3,5 МБ. [Усі версії та зміни](https://github.com/Ol-Bzp/wgt-master/releases)
 
 ![Список телевізорів](docs/1-tv-uk.png)
 
