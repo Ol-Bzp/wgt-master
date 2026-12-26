@@ -1,0 +1,25 @@
+1 ICON "icon.ico"
+1 VERSIONINFO
+FILEVERSION 0,7,3,0
+PRODUCTVERSION 0,7,3,0
+FILEOS 0x40004
+FILETYPE 0x1
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "042204B0"
+  BEGIN
+   VALUE "FileDescription", L"WGT \x041C\x0430\x0439\x0441\x0442\x0435\x0440"
+   VALUE "ProductName", L"WGT \x041C\x0430\x0439\x0441\x0442\x0435\x0440"
+   VALUE "CompanyName", "Ol.Bzp"
+   VALUE "LegalCopyright", "Copyright (c) 2026 Ol.Bzp"
+   VALUE "FileVersion", "0.7.3"
+   VALUE "ProductVersion", "0.7.3"
+   VALUE "OriginalFilename", "WGT-Master.exe"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x422, 0x4B0
+ END
+END
