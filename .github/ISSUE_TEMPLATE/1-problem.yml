@@ -1,0 +1,34 @@
+name: Щось не працює / Something does not work
+description: Телевізор не знайдено, програма не встановилася, інша помилка / TV not found, install failed, other errors
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Пишіть українською або англійською. **Не додавайте паролі та вміст папки `%AppData%\WGT-Master`**: це повідомлення бачать усі.
+        Write in Ukrainian or English. **Do not add passwords or anything from the `%AppData%\WGT-Master` folder**: this message is public.
+  - type: input
+    id: model
+    attributes:
+      label: Модель телевізора / TV model
+      description: "На ТВ: Налаштування > Підтримка > Про телевізор / On the TV: Settings > Support > About This TV"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Що сталося / What happened
+      description: Що ви робили і що побачили. Можна додати знімок екрана. / What you did and what you saw. A screenshot helps.
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Звіт / Report
+      description: Кнопка «Скопіювати звіт» у програмі, потім вставте сюди / Press "Copy report" in the program and paste it here
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: Версія програми / Program version
+      description: Унизу вікна «Довідка» / At the bottom of the Help window

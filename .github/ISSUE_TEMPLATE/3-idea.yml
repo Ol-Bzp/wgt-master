@@ -1,0 +1,10 @@
+name: Ідея / Idea
+description: Чого бракує в програмі / What the program is missing
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Що додати або змінити / What to add or change
+    validations:
+      required: true

@@ -1,0 +1,21 @@
+name: Мій телевізор працює / My TV works
+description: Допоможіть скласти список перевірених телевізорів / Help build the list of tested TVs
+labels: [tested]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Модель і рік телевізора / TV model and year
+    validations:
+      required: true
+  - type: dropdown
+    id: account
+    attributes:
+      label: Чи потрібен був вхід в акаунт Samsung / Was a Samsung sign-in needed
+      options: ["Ні / No", "Так / Yes"]
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Примітки / Notes
